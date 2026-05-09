@@ -1,0 +1,45 @@
+{
+  "Medical": [
+    "patient",
+    "diagnosis",
+    "prescription",
+    "clinic",
+    "symptoms",
+    "doctor",
+    "hospital",
+    "medical",
+    "health"
+  ],
+  "Invoice": [
+    "invoice",
+    "total",
+    "amount due",
+    "tax",
+    "billing",
+    "bill to",
+    "subtotal",
+    "payment",
+    "vat"
+  ],
+  "Tax": [
+    "tax return",
+    "irs",
+    "deduction",
+    "taxable income",
+    "w-2",
+    "1099",
+    "refund",
+    "revenue authority",
+    "kra"
+  ],
+  "Contract": [
+    "agreement",
+    "terms and conditions",
+    "signature",
+    "parties",
+    "hereby",
+    "clause",
+    "obligations",
+    "liability"
+  ]
+}

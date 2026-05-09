@@ -1,0 +1,8 @@
+_pycache_
+.env
+venvl/
+__pycache__/
+*.pyc
+venv/
+skeey/
+output/

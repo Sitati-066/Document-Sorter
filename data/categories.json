@@ -1,0 +1,22 @@
+{
+  "Medical": {
+    "bin": 1,
+    "folder": "Medical"
+  },
+  "Invoice": {
+    "bin": 2,
+    "folder": "Invoice"
+  },
+  "Tax": {
+    "bin": 3,
+    "folder": "Tax"
+  },
+  "Contract": {
+    "bin": 4,
+    "folder": "Contract"
+  },
+  "Uncategorized": {
+    "bin": 5,
+    "folder": "Uncategorized"
+  }
+}
